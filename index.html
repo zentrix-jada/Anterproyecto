@@ -202,6 +202,59 @@ body.editing [contenteditable]{outline:1px dashed var(--amber);outline-offset:4p
 .orow p{font-size:27px;line-height:1.35;color:var(--ink)}
 .od3 .orow{padding:22px 44px}.od3 .orow h3{font-size:33px;margin-bottom:10px}.od3 .orow p{font-size:25px}.od3 .orow .on{font-size:70px}
 .od2 .orow{padding:36px 48px}.od2 .orow p{font-size:30px}.od2 .orow h3{font-size:40px}
+
+/* === LOGO, PORTADA E IMÁGENES DE ASSETS === */
+.logo-mini{position:absolute;left:120px;bottom:20px;background:#fff;border-radius:14px;padding:8px 16px;line-height:0}
+.logo-mini img{width:180px}
+.s-title .logo{position:absolute;left:120px;top:200px;background:#fff;border-radius:32px;padding:34px 44px;line-height:0}
+.s-title .logo img{width:620px}
+.s-title .main{left:940px;top:230px;bottom:auto;width:860px}
+.s-title h1{font-size:150px}
+.s-title .sub{margin-top:34px;font-size:42px;color:var(--ink)}
+.team{position:absolute;left:120px;right:120px;bottom:110px;display:grid;grid-template-columns:1fr 1fr;gap:0 80px}
+.team .tag{grid-column:span 2;margin-bottom:8px}
+.team div{display:flex;justify-content:space-between;padding:16px 0;border-top:1px solid var(--line);font-size:28px}
+.team div span:last-child{color:var(--cyan);font-weight:600}
+.logos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+.logos .card{display:flex;gap:36px;align-items:center;padding:34px 38px}
+.logos .ico{flex:none;width:220px;height:190px;background:#fff;border-radius:20px;display:grid;place-items:center}
+.logos .ico img{width:184px;height:154px;object-fit:contain}
+.logos h3{color:var(--cyan);margin-bottom:10px;font-size:34px}
+.logos h3 small{font-family:var(--font-body);font-size:22px;color:var(--muted);margin-left:8px}
+.logos p{font-size:26px;color:var(--ink);line-height:1.35}
+.logos.tools{grid-template-columns:repeat(3,1fr)}
+.logos.tools .card{flex-direction:column;text-align:center;padding:48px 40px}
+.logos.tools .ico{width:100%;height:260px}
+.logos.tools .ico img{width:300px;height:200px}
+.logos.tools p{font-size:29px}
+.figure{position:absolute;left:0;right:0;top:215px;margin:0 auto;width:fit-content;padding:8px}
+.figure a{display:block;line-height:0;cursor:zoom-in}
+.shot.figure img{height:785px;width:auto}
+.gantt{position:absolute;left:80px;top:196px;width:1760px;height:818px;display:flex;align-items:center;justify-content:center}
+.gantt a{display:block;line-height:0;background:#fff;border-radius:16px;padding:8px;cursor:zoom-in;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.gantt img{display:block;max-width:1744px;max-height:802px;width:auto;height:auto}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:52px;align-items:stretch}
+.dos .card{padding:38px 46px}
+.dos .tag{display:block;margin-bottom:22px;color:var(--cyan)}
+.dos li{list-style:none;font-size:31px;color:var(--ink);padding:16px 0 16px 34px;position:relative;line-height:1.3}
+.dos li::before{content:"";position:absolute;left:0;top:30px;width:11px;height:11px;border-radius:50%;background:var(--amber)}
+.dos .role{padding:34px 0}.dos .role.first{padding-top:0}.dos .role p{font-size:31px}
+.flow3 .lab{width:300px}
+.s-seg .dos{grid-template-columns:1.6fr 1fr;margin-top:40px}
+.s-seg .dos li{font-size:28px;padding:9px 0 9px 34px}
+.s-seg .dos li::before{top:22px}
+/* diapositivas de imagen: título compacto, logo y número arriba a la derecha */
+.s-fig .pad{padding-top:44px}
+.s-fig h2{margin-top:6px;line-height:1.1}
+.s-fig .logo-mini{left:auto;right:80px;top:40px;bottom:auto}
+.s-fig .page{right:332px;top:76px;bottom:auto}
+.s-fig .figure{top:176px}
+.s-fig .shot.figure img{height:850px}
+.s-fig .gantt{top:176px;height:874px}
+.s-fig .gantt img{max-height:858px}
+.s-obj .pad{padding-top:64px}
+.s-obj .gen{padding:24px 44px}.s-obj .gen p{font-size:27px}
+.s-obj .od .orow{padding:14px 44px}.s-obj .od .orow h3{font-size:30px;margin-bottom:6px}.s-obj .od .orow p{font-size:24px}.s-obj .od .orow .on{font-size:64px}
 </style>
 </head>
 <body>
@@ -210,21 +263,26 @@ body.editing [contenteditable]{outline:1px dashed var(--amber);outline-offset:4p
 <main class="deck-stage" id="deckStage">
 
 <!-- ===== 1. PORTADA ===== -->
-
 <section class="slide s-title active">
   <div class="ring"></div>
   <div class="brand reveal"><i></i>Papelería JAYA · Ixil, Yucatán</div>
+  <div class="logo reveal d2"><img src="assets/logo-jaya.png" alt="Logotipo de Papelería JAYA"></div>
   <div class="main">
     <h1 class="reveal d1">Proyecto Jaya</h1>
-    <blockquote class="reveal d3">“En el contexto del hinduismo, "Jaya" simboliza la victoria y el triunfo, y es un concepto recurrente en diversas tradiciones. ”</blockquote>
-    
+    <p class="sub reveal d3">Sistema para el Control de Inventario, Ventas y Accesos de Usuarios</p>
+  </div>
+  <div class="team reveal d4"><span class="tag">Integrantes · Matrícula</span>
+    <div><span>Buitrago Rios Juan Pablo</span><span>04230008</span></div>
+    <div><span>Chay May David Osvaldo</span><span>04230018</span></div>
+    <div><span>Guardia Canche Maria Alexandra</span><span>04230032</span></div>
+    <div><span>Pech Manrique Argel Jesus</span><span>04230045</span></div>
   </div>
 </section>
 
-<!-- ===== 2. CONTEXTO ===== -->
-
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>01</b>Contexto del lugar</div>
+<!-- ===== 2. DESCRIPCIÓN ===== -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>01</b>Descripción</div>
   <h2 class="reveal d1">Un comercio, <em>una libreta</em></h2>
   <div class="ctx">
     <div class="card reveal d2"><span class="tag">Lugar</span><p>Papelería JAYA, pequeño comercio en Ixil, Yucatán</p></div>
@@ -234,12 +292,14 @@ body.editing [contenteditable]{outline:1px dashed var(--amber);outline-offset:4p
     <div class="card reveal d6"><span class="tag">Situación actual</span><p>Ventas, entradas, gastos y existencias en una sola libreta, sin equipo de cómputo</p></div>
     <div class="card reveal d7" style="grid-column:span 3"><span class="tag">Beneficiarios</span><p>Propietario (información confiable y supervisión remota) y clientes (productos disponibles)</p></div>
   </div>
-  <div class="page">02 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">02 / 19</div>
+</section>
 
 <!-- ===== 3. PROBLEMÁTICA ===== -->
-
-<section class="slide"><div class="pad">
+<section class="slide">
+<div class="pad">
   <div class="eyebrow reveal"><b>02</b>Problemática</div>
   <h2 class="reveal d1">Papelería JAYA, <em>sin respaldo</em></h2>
   <div class="prob">
@@ -249,17 +309,40 @@ body.editing [contenteditable]{outline:1px dashed var(--amber);outline-offset:4p
     <div class="card reveal d4"><span class="num">iii.</span><h3>Riesgo de pérdida de información</h3><p>Una libreta mojada dificultó recuperar los registros del negocio.</p></div>
     <div class="card reveal d5"><span class="num">iv.</span><h3>Control de inventario</h3><p>Actualización manual de existencias al finalizar la jornada.</p></div>
   </div>
-  <div class="page">03 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">03 / 19</div>
+</section>
 
-<!-- ===== 4. JUSTIFICACIÓN ===== -->
-<!-- NOTAS DEL ORADOR 4: (1 min 05 s) Como acaban de ver, todo el control de la papelería depende de una sola libreta, y cuando se mojó, reconstruir el inventario tomó entre 5 y 7 horas. Ese es el punto de partida de nuestro proyecto.
+<!-- ===== 4. OBJETIVOS ===== -->
+<!-- NOTAS DEL ORADOR 4: (1 min 15 s) Nuestro objetivo general es desarrollar un sistema de punto de venta web para la papelería JAYA, con registro de ventas, gastos y entradas de mercancía, actualización inmediata de existencias, consulta remota y control de acceso de usuarios, para mejorar la confiabilidad de la información y la supervisión de las operaciones.
+
+Para lograrlo, planteamos nueve objetivos específicos en etapas. Primero, análisis y diseño: levantar requerimientos con el propietario y el empleado, y diseñar la base de datos y la interfaz. Segundo, desarrollo: los módulos de ventas, inventario con alertas de reabastecimiento, gastos, usuarios con roles de administrador y vendedor, y un historial de cada cambio, que responde a que hoy no se sabe quién hizo cada registro. Por último, reportes de ventas, gastos, entradas e inventario que el propietario podrá consultar de forma remota, y la validación con pruebas funcionales, de integración, de usabilidad y de aceptación junto con el personal de la papelería. -->
+<section class="slide s-obj">
+<div class="pad">
+  <div class="eyebrow reveal"><b>03</b>Objetivos</div>
+  <div class="gen reveal d1" style="margin-top:28px"><span class="tag">Objetivo general</span>
+    <p>Desarrollar un sistema de punto de venta web para la papelería JAYA, con registro de ventas, gastos y entradas de mercancía, actualización inmediata de existencias, consulta remota de la información y control de acceso de los usuarios por parte del administrador, para la mejora de la confiabilidad de la información y de la supervisión de las operaciones.</p></div>
+  <div class="eyebrow reveal d1" style="margin-top:28px">Objetivos específicos</div>
+  <div class="od od3" style="margin-top:18px;gap:16px">
+    <div class="card orow reveal d2"><div class="on">1</div><div class="ob"><h3>Diseñar la base de datos y la interfaz del sistema</h3><div class="cols"><div><span class="tag">A partir de</span><p>los requerimientos identificados y las actividades de cada tipo de usuario</p></div><div><span class="tag">Para</span><p>el establecimiento de la estructura de la información y la navegación del sistema</p></div></div></div></div>
+    <div class="card orow reveal d3"><div class="on">2</div><div class="ob"><h3>Desarrollar los módulos de ventas e inventario</h3><div class="cols"><div><span class="tag">Mediante</span><p>el registro de cada operación con descuento inmediato de existencias, la consulta de productos y alertas de reabastecimiento</p></div><div><span class="tag">Para</span><p>la prevención de diferencias con el inventario físico y la disponibilidad oportuna de los productos</p></div></div></div></div>
+    <div class="card orow reveal d4"><div class="on">3</div><div class="ob"><h3>Validar el funcionamiento del sistema</h3><div class="cols"><div><span class="tag">Mediante</span><p>pruebas funcionales, de integración, usabilidad y aceptación con el administrador y los vendedores de la papelería</p></div><div><span class="tag">Para</span><p>la verificación de los módulos establecidos y el cumplimiento de los requerimientos</p></div></div></div></div>
+  </div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">04 / 19</div>
+</section>
+
+<!-- ===== 5. JUSTIFICACIÓN ===== -->
+<!-- NOTAS DEL ORADOR 5: (1 min 05 s) Como acaban de ver, todo el control de la papelería depende de una sola libreta, y cuando se mojó, reconstruir el inventario tomó entre 5 y 7 horas. Ese es el punto de partida de nuestro proyecto.
 
 Un sistema de punto de venta web resuelve directamente esa situación: guarda la información de forma digital y con respaldos, así que ya no depende de un solo medio físico; actualiza las existencias en cada venta y no al final del día, y registra qué usuario hizo cada operación.
 
 Esto tiene tres impactos. En lo económico, se reducen las pérdidas por faltantes y errores, y se planean mejor las compras. En lo social, los clientes encuentran los productos disponibles y un pequeño comercio de Ixil se digitaliza. Y en lo académico, aplicamos en un caso real lo aprendido en la carrera y vinculamos al Tecnológico con un negocio de la región. -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>03</b>Justificación</div>
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>04</b>Justificación</div>
   <h2 class="reveal d1">¿Por qué?</h2>
   <div class="just">
     <div class="why reveal d2"><span class="tag">De una libreta a un sistema web</span>
@@ -270,77 +353,58 @@ Esto tiene tres impactos. En lo económico, se reducen las pérdidas por faltant
       <div class="card reveal d5"><span class="tag">Académico</span><p>Aplicación de la carrera y vinculación con el sector productivo</p></div>
     </div>
   </div>
-  <div class="page">04 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">05 / 19</div>
+</section>
 
-<!-- ===== 5. OBJETIVOS ===== -->
-<!-- NOTAS DEL ORADOR 5: (1 min 15 s) Nuestro objetivo general es desarrollar un sistema de punto de venta web para la papelería JAYA, con registro de ventas, gastos y entradas de mercancía, actualización inmediata de existencias, consulta remota y control de acceso de usuarios, para mejorar la confiabilidad de la información y la supervisión de las operaciones.
-
-Para lograrlo, planteamos nueve objetivos específicos en etapas. Primero, análisis y diseño: levantar requerimientos con el propietario y el empleado, y diseñar la base de datos y la interfaz. Segundo, desarrollo: los módulos de ventas, inventario con alertas de reabastecimiento, gastos, usuarios con roles de administrador y vendedor, y un historial de cada cambio, que responde a que hoy no se sabe quién hizo cada registro. Por último, reportes de ventas, gastos, entradas e inventario que el propietario podrá consultar de forma remota, y la validación con pruebas funcionales, de integración, de usabilidad y de aceptación junto con el personal de la papelería. -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>04</b>Objetivos</div>
-  <div class="gen reveal d1"><span class="tag">Objetivo general</span>
-    <p>Desarrollar un sistema de punto de venta web para la papelería JAYA, con registro de ventas, gastos y entradas de mercancía, actualización inmediata de existencias, consulta remota de la información y control de acceso de los usuarios por parte del administrador, para la mejora de la confiabilidad de la información y de la supervisión de las operaciones.</p></div>
-  <div class="obj">
-    <div class="card reveal d2"><span class="tag">Análisis y diseño</span><ul>
-      <li><span>1</span>Requerimientos con entrevistas y observación</li><li><span>2</span>Base de datos e interfaz</li></ul></div>
-    <div class="card reveal d3"><span class="tag">Desarrollo</span><ul>
-      <li><span>3</span>Ventas</li><li><span>4</span>Inventario y alertas</li><li><span>5</span>Gastos</li><li><span>6</span>Usuarios y permisos</li><li><span>7</span>Historial de operaciones</li></ul></div>
-    <div class="card reveal d4"><span class="tag">Reportes y validación</span><ul>
-      <li><span>8</span>Reportes con consulta remota</li><li><span>9</span>Pruebas funcionales, de integración, usabilidad y aceptación</li></ul></div>
+<!-- ===== 6. DESCRIPCIÓN DEL PROYECTO ===== -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>05</b>Descripción del proyecto</div>
+  <h2 class="reveal d1">Sistema de punto de <em>venta web</em></h2>
+  <div class="mods" style="grid-template-columns:repeat(6,1fr)">
+    <div class="card reveal d2" style="grid-column:span 2"><h3>Inventario</h3><p>Productos, existencias y alertas de abastecimiento.</p></div>
+    <div class="card reveal d3" style="grid-column:span 2"><h3>Ventas</h3><p>Registros de operaciones, pago en efectivo y actualización del stock.</p></div>
+    <div class="card reveal d4" style="grid-column:span 2"><h3>Gastos y Entrada</h3><p>Mercancía recibida y egresos del establecimiento.</p></div>
+    <div class="card reveal d6" style="grid-column:span 3"><h3>Reportes</h3><p>Consulta de operaciones por fecha y periodo.</p></div>
+    <div class="card reveal d7" style="grid-column:span 3"><h3>Usuarios</h3><p>Accesos y permisos para administrador y vendedor.</p></div>
   </div>
-  <div class="page">05 / 15</div>
-</div></section>
+  <div class="flow3 reveal d8"><div class="lab">Funcionamiento general</div>
+    <div class="st">Registro de operaciones</div><div class="ar">→</div><div class="st">Actualización de datos</div><div class="ar">→</div><div class="st">Consulta y supervisión</div></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">06 / 19</div>
+</section>
 
-<!-- ===== OBJETIVOS ESPECÍFICOS (detalle): Análisis y diseño ===== -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>04</b>Objetivos específicos</div>
-  <h2 class="reveal d1" style="font-size:68px">Análisis y <em>diseño</em></h2>
-  <div class="od od2">
-    <div class="card orow reveal d2"><div class="on">1</div><div class="ob"><h3>Identificar los requerimientos funcionales y no funcionales del sistema</h3><div class="cols"><div><span class="tag">Mediante</span><p>entrevistas al administrador y a los empleados y observación de los procesos actuales de venta, inventario, gastos y registro</p></div><div><span class="tag">Para</span><p>la definición del alcance del sistema</p></div></div></div></div>
-    <div class="card orow reveal d3"><div class="on">2</div><div class="ob"><h3>Diseñar la base de datos y la interfaz del sistema</h3><div class="cols"><div><span class="tag">A partir de</span><p>los requerimientos identificados y las actividades de cada tipo de usuario</p></div><div><span class="tag">Para</span><p>el establecimiento de la estructura de la información y la navegación del sistema</p></div></div></div></div>
+<!-- ===== 7. SEGURIDAD Y ROLES ===== -->
+<section class="slide s-seg">
+<div class="pad">
+  <div class="eyebrow reveal"><b>05</b>Descripción del proyecto</div>
+  <h2 class="reveal d1">Seguridad <em>y roles</em></h2>
+  <div class="dos">
+    <div class="card reveal d2"><span class="tag">Medidas de seguridad</span><ul>
+      <li><strong>Acceso:</strong> autenticación y permisos por rol</li>
+      <li><strong>Contraseñas:</strong> hash Argon2id con sal aleatoria</li>
+      <li><strong>Sesiones:</strong> expiración y límite de intentos fallidos</li>
+      <li><strong>Comunicación:</strong> HTTPS y validación en cliente y servidor</li>
+      <li><strong>Inyección SQL:</strong> consultas parametrizadas con SQLAlchemy</li>
+      <li><strong>Base de datos:</strong> usuario con permisos restringidos; credenciales y claves fuera del código</li>
+      <li><strong>Respaldo semanal (cron):</strong> .zip con contraseña, en el servidor y en Google Drive (rclone, verificación en dos pasos)</li>
+      <li><strong>Restauración:</strong> importación del respaldo con phpMyAdmin</li></ul></div>
+    <div class="card reveal d3"><span class="tag">Roles y usuarios</span>
+      <div class="role first"><h3>Administrador</h3><p>Gestiona cuentas, permisos, inventario, ventas, entradas y gastos, reportes e historial.</p></div>
+      <div class="role"><h3>Vendedor</h3><p>Registra ventas, registra movimientos en el historial y consulta inventario y reportes.</p></div></div>
   </div>
-  <div class="page">06 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">07 / 19</div>
+</section>
 
-<!-- ===== OBJETIVOS ESPECÍFICOS (detalle): Desarrollo de módulos ===== -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>04</b>Objetivos específicos</div>
-  <h2 class="reveal d1" style="font-size:68px">Desarrollo <em>de módulos</em></h2>
-  <div class="od od3">
-    <div class="card orow reveal d2"><div class="on">3</div><div class="ob"><h3>Desarrollar el módulo de ventas</h3><div class="cols"><div><span class="tag">Mediante</span><p>el registro de cada operación con descuento inmediato de las existencias</p></div><div><span class="tag">Para</span><p>la prevención de diferencias entre los registros y el inventario físico</p></div></div></div></div>
-    <div class="card orow reveal d3"><div class="on">4</div><div class="ob"><h3>Desarrollar el módulo de inventario</h3><div class="cols"><div><span class="tag">Mediante</span><p>el registro de productos, la consulta de existencias y alertas de reabastecimiento</p></div><div><span class="tag">Para</span><p>la disponibilidad oportuna de los productos solicitados por los clientes</p></div></div></div></div>
-    <div class="card orow reveal d4"><div class="on">5</div><div class="ob"><h3>Desarrollar el módulo de gastos</h3><div class="cols"><div><span class="tag">Mediante</span><p>el registro de egresos de dos tipos: de proveedor, con captura de los productos recibidos para su entrada al inventario, y generales, como luz o internet, con captura de un solo monto</p></div><div><span class="tag">Para</span><p>el control de las salidas de dinero y la actualización de las existencias</p></div></div></div></div>
-  </div>
-  <div class="page">07 / 15</div>
-</div></section>
-
-<!-- ===== OBJETIVOS ESPECÍFICOS (detalle): Desarrollo: usuarios e historial ===== -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>04</b>Objetivos específicos</div>
-  <h2 class="reveal d1" style="font-size:68px">Desarrollo: <em>usuarios e historial</em></h2>
-  <div class="od od2">
-    <div class="card orow reveal d2"><div class="on">6</div><div class="ob"><h3>Desarrollar el módulo de usuarios y permisos</h3><div class="cols"><div><span class="tag">Mediante</span><p>cuentas con roles de administrador y vendedor</p></div><div><span class="tag">Para</span><p>la restricción de funciones y la identificación del autor de cada registro</p></div></div></div></div>
-    <div class="card orow reveal d3"><div class="on">7</div><div class="ob"><h3>Desarrollar un historial de operaciones</h3><div class="cols"><div><span class="tag">Mediante</span><p>el almacenamiento de cada alta, modificación y eliminación en ventas, inventario y gastos</p></div><div><span class="tag">Para</span><p>la detección de errores, la asignación de responsabilidades y la recuperación de la información</p></div></div></div></div>
-  </div>
-  <div class="page">08 / 15</div>
-</div></section>
-
-<!-- ===== OBJETIVOS ESPECÍFICOS (detalle): Reportes y validación ===== -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>04</b>Objetivos específicos</div>
-  <h2 class="reveal d1" style="font-size:68px">Reportes y <em>validación</em></h2>
-  <div class="od od2">
-    <div class="card orow reveal d2"><div class="on">8</div><div class="ob"><h3>Generar reportes de ventas diarias, gastos, entradas de mercancía y estado del inventario</h3><div class="cols"><div><span class="tag">Mediante</span><p>el sistema web</p></div><div><span class="tag">Para</span><p>la consulta remota del administrador</p></div></div></div></div>
-    <div class="card orow reveal d3"><div class="on">9</div><div class="ob"><h3>Validar el funcionamiento del sistema</h3><div class="cols"><div><span class="tag">Mediante</span><p>pruebas funcionales, de integración, usabilidad y aceptación con el administrador y los vendedores de la papelería</p></div><div><span class="tag">Para</span><p>la verificación de los módulos establecidos y el cumplimiento de los requerimientos</p></div></div></div></div>
-  </div>
-  <div class="page">09 / 15</div>
-</div></section>
-
-<!-- ===== 6. ALCANCES Y LIMITACIONES ===== -->
-
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>05</b>Alcances y limitaciones</div>
+<!-- ===== 8. ALCANCES Y LIMITACIONES ===== -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>06</b>Alcances y limitaciones</div>
   <h2 class="reveal d1">Hasta dónde <em>llega</em></h2>
   <div class="alc">
     <div class="card yes reveal d2"><h3><i>✓</i>¿Qué hará?</h3><ul>
@@ -352,77 +416,149 @@ Para lograrlo, planteamos nueve objetivos específicos en etapas. Primero, anál
     <div class="card res reveal d5"><h3><i>⏱</i>Tiempo y recursos</h3><ul>
       <li>Desarrollo de 6 semanas</li><li>Tecnologías definidas</li><li>Equipo de cómputo e internet</li></ul></div>
   </div>
-  <div class="page">10 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">08 / 19</div>
+</section>
 
-<!-- ===== 7. DESCRIPCIÓN ===== -->
-
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>06</b>Descripción</div>
-  <h2 class="reveal d1">Sistema de punto de <em>venta web</em></h2>
-  <div class="mods">
-    <div class="card reveal d2"><h3>Inventario</h3><p>Productos, existencias y alertas de abastecimiento.</p></div>
-    <div class="card reveal d3"><h3>Ventas</h3><p>Registros de operaciones, pago en efectivo y actualización del stock.</p></div>
-    <div class="card reveal d4"><h3>Entrada</h3><p>Registro de mercancía recibida y actualización de existencias.</p></div>
-    <div class="card reveal d5"><h3>Gastos</h3><p>Control de egresos del establecimiento.</p></div>
-    <div class="card reveal d6"><h3>Reportes</h3><p>Consulta de operaciones por fecha y periodo.</p></div>
-    <div class="card reveal d7"><h3>Usuarios</h3><p>Accesos y permisos para administrador y vendedor.</p></div>
+<!-- ===== 9. TECNOLOGÍAS ===== -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>07</b>Tecnologías usadas</div>
+  <h2 class="reveal d1">Con qué <em>se construye</em></h2>
+  <div class="logos">
+    <div class="card reveal d2"><div class="ico"><img src="assets/tecnologias_usadas/react.png" alt="Logotipo de React"></div><div><h3>React-js <small>Versión 19.3.1</small></h3><p>Permite crear interfaces dinámicas y modulares mediante componentes reutilizables, facilitando el mantenimiento y la escalabilidad del código.</p></div></div>
+    <div class="card reveal d3"><div class="ico"><img src="assets/tecnologias_usadas/python.png" alt="Logotipo de Python"></div><div><h3>Python <small>Versión 3.13.5</small></h3><p>Cuenta con una sintaxis limpia, rápida curva de desarrollo y un amplio ecosistema de librerías para el procesamiento eficiente de la lógica de negocio.</p></div></div>
+    <div class="card reveal d4"><div class="ico"><img src="assets/tecnologias_usadas/mariadb.png" alt="Logotipo de MariaDB"></div><div><h3>MariaDB <small>Versión 11.8.9</small></h3><p>Garantiza la integridad, seguridad y consistencia de los datos estructurados mediante un motor relacional robusto, rápido y de código abierto.</p></div></div>
+    <div class="card reveal d5"><div class="ico"><img src="assets/tecnologias_usadas/fastapi.png" alt="Logotipo de FastAPI"></div><div><h3>FastAPI <small>Versión 0.165.0</small></h3><p>Brinda alto rendimiento mediante programación asíncrona, validación automática de datos y generación nativa de documentación interactiva (Swagger/OpenAPI).</p></div></div>
   </div>
-  <div class="flow3 reveal d8"><div class="lab">Funcionamiento general</div>
-    <div class="st">Registro de operaciones</div><div class="ar">→</div><div class="st">Actualización de datos</div><div class="ar">→</div><div class="st">Consulta y supervisión</div></div>
-  <div class="page">11 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">09 / 19</div>
+</section>
 
-<!-- ===== 8. USUARIOS, ROLES Y TECNOLOGÍAS ===== -->
-<!-- NOTAS DEL ORADOR 8: (40 s) El sistema tiene dos tipos de usuario. El administrador gestiona cuentas y permisos, y tiene acceso a inventario, ventas, entradas, gastos, reportes e historial. El vendedor se concentra en registrar ventas y consultar inventario; cualquier otra función depende de los permisos que le asigne el administrador. En el diagrama de casos de uso se ve esa diferencia. En tecnologías, la interfaz web usa React y CSS, la lógica del servidor Python y los datos se guardan en MySQL. Node.js solo se usa como herramienta para desarrollar en React. -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>07</b>Usuarios, roles y tecnologías</div>
-  <h2 class="reveal d1" style="font-size:72px">Dos roles, <em>tres tecnologías</em></h2>
-  <div class="rt">
-    <div class="left">
-      <div class="card reveal d2"><span class="tag">Roles</span>
-        <div class="role first"><h3>Administrador</h3><p>Gestiona cuentas, permisos, inventario, ventas, entradas, gastos, reportes e historial.</p></div>
-        <div class="role"><h3>Vendedor</h3><p>Registra ventas y consulta inventario; lo demás, según sus permisos.</p></div></div>
-      <div class="card reveal d3"><span class="tag">Tecnologías</span><div class="tech">
-        <div><b>React-JS y CSS</b><span>Interfaz web</span></div>
-        <div><b>Python con FastAPI</b><span>Lógica del servidor</span></div>
-        <div><b>MySQL</b><span>Base de datos</span></div></div></div>
-    </div>
-    <div class="shot reveal d4"><img src="Diagrama%20de%20Casos%20de%20Uso.png" alt="Diagrama de casos de uso: administrador y vendedor"></div>
+<!-- ===== 10. HERRAMIENTAS ===== -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>08</b>Herramientas usadas</div>
+  <h2 class="reveal d1">Cómo <em>trabajamos</em></h2>
+  <div class="logos tools">
+    <div class="card reveal d2"><div class="ico"><img src="assets/herramientas_usadas/github.png" alt="Logotipo de GitHub"></div><div><h3>GitHub</h3><p>Centraliza los repositorios del proyecto en la nube, facilitando la colaboración en equipo, la revisión de código (Pull Requests) y el respaldo continuo.</p></div></div>
+    <div class="card reveal d3"><div class="ico"><img src="assets/herramientas_usadas/git.png" alt="Logotipo de Git"></div><div><h3>Git</h3><p>Permite llevar un historial detallado de los cambios en el código fuente, trabajar en ramas paralelas sin conflictos y revertir errores de forma segura.</p></div></div>
+    <div class="card reveal d4"><div class="ico"><img src="assets/herramientas_usadas/trello.png" alt="Logotipo de Trello"></div><div><h3>Trello</h3><p>Facilita la organización visual de tareas y el seguimiento del progreso mediante tableros, optimizando la asignación de actividades y entregas.</p></div></div>
   </div>
-  <div class="page">12 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">10 / 19</div>
+</section>
 
-<!-- ===== 9. DIAGRAMA DE PROCESOS (imagen PNG) ===== -->
-<!-- NOTAS DEL ORADOR 9: (30 s) Este diagrama muestra el flujo del sistema. El usuario inicia sesión y el sistema valida sus credenciales. Al elegir un módulo, valida sus permisos; si no los tiene, muestra acceso denegado. Si los tiene, realiza la operación; en ventas también se revisan las existencias. La información se guarda en la base de datos con un historial del usuario y la fecha. Al terminar, continúa con otra operación o cierra sesión. -->
-<section class="slide s-proc"><div class="pad" style="padding-top:80px">
-  <div class="eyebrow reveal"><b>08</b>Diagrama de procesos</div>
-  <div class="shot reveal d2"><img src="Diagrama%20de%20Procesos%20v2.png" alt="Diagrama de procesos del sistema"></div>
-  <div class="page">13 / 15</div>
-</div></section>
+<!-- ===== 11. CASOS DE USO ===== -->
+<!-- NOTAS DEL ORADOR 11: (40 s) El sistema tiene dos tipos de usuario. El administrador gestiona cuentas y permisos, y tiene acceso a inventario, ventas, entradas, gastos, reportes e historial. El vendedor se concentra en registrar ventas y consultar inventario; cualquier otra función depende de los permisos que le asigne el administrador. En el diagrama de casos de uso se ve esa diferencia. En tecnologías, la interfaz web usa React y CSS, la lógica del servidor Python y los datos se guardan en MySQL. Node.js solo se usa como herramienta para desarrollar en React. -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Casos <em>de uso</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" alt="Diagrama de casos de uso: administrador y vendedor"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">11 / 19</div>
+</section>
 
-<!-- ===== 10. NORMAS ===== -->
-<!-- NOTAS DEL ORADOR 10: (1 min 05 s) El proyecto se apoya en cuatro normas. ISO/IEC 25010 define la calidad del producto: en las pruebas con el propietario y el empleado evaluaremos adecuación funcional, eficiencia, capacidad de interacción, fiabilidad y seguridad, es decir, que los módulos funcionen, que la interfaz sea fácil de usar y que los tiempos de respuesta sean adecuados. ISO/IEC 27001 aporta controles de seguridad: control de acceso y derechos de acceso, que vemos en el inicio de sesión y los permisos por rol; autenticación y criptografía para proteger credenciales; registro de actividades, que es el historial, y respaldos, que evitan repetir lo que pasó con la libreta mojada. ISO/IEC 29110 organiza el trabajo con su perfil básico para equipos muy pequeños: gestión del proyecto e implementación del software. Por último, IEEE 830 nos sirvió para documentar los requisitos; como ese estándar fue sustituido, la referencia vigente es ISO/IEC/IEEE 29148 de 2018. -->
-<section class="slide"><div class="pad">
-  <div class="eyebrow reveal"><b>09</b>Normas de calidad y aplicación</div>
+<!-- ===== 12. ENTIDAD RELACIÓN ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Entidad <em>relación</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/diagrama_e-r.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/diagrama_e-r.png" alt="Diagrama entidad relación de la base de datos"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">12 / 19</div>
+</section>
+
+<!-- ===== 13. DIAGRAMA DE PROCESOS ===== -->
+<!-- NOTAS DEL ORADOR 13: (30 s) Este diagrama muestra el flujo del sistema. El usuario inicia sesión y el sistema valida sus credenciales. Al elegir un módulo, valida sus permisos; si no los tiene, muestra acceso denegado. Si los tiene, realiza la operación; en ventas también se revisan las existencias. La información se guarda en la base de datos con un historial del usuario y la fecha. Al terminar, continúa con otra operación o cierra sesión. -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Diagrama de <em>procesos</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" alt="Diagrama de procesos del sistema"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">13 / 19</div>
+</section>
+
+<!-- ===== 14. NORMAS ===== -->
+<!-- NOTAS DEL ORADOR 14: (1 min 05 s) El proyecto se apoya en cuatro normas. ISO/IEC 25010 define la calidad del producto: en las pruebas con el propietario y el empleado evaluaremos adecuación funcional, eficiencia, capacidad de interacción, fiabilidad y seguridad, es decir, que los módulos funcionen, que la interfaz sea fácil de usar y que los tiempos de respuesta sean adecuados. ISO/IEC 27001 aporta controles de seguridad: control de acceso y derechos de acceso, que vemos en el inicio de sesión y los permisos por rol; autenticación y criptografía para proteger credenciales; registro de actividades, que es el historial, y respaldos, que evitan repetir lo que pasó con la libreta mojada. ISO/IEC 29110 organiza el trabajo con su perfil básico para equipos muy pequeños: gestión del proyecto e implementación del software. Por último, IEEE 830 nos sirvió para documentar los requisitos; como ese estándar fue sustituido, la referencia vigente es ISO/IEC/IEEE 29148 de 2018. -->
+<section class="slide">
+<div class="pad">
+  <div class="eyebrow reveal"><b>10</b>Normas de calidad y aplicación</div>
   <h2 class="reveal d1">Cuatro normas <em>de respaldo</em></h2>
   <div class="norm">
     <div class="card reveal d2" data-n="01"><span class="tag">Calidad del producto</span><h3>ISO/IEC 25010</h3><p>Evalúa funcionalidad, usabilidad, rendimiento, fiabilidad y seguridad en las pruebas con el propietario y el empleado.</p></div>
-    <div class="card reveal d3" data-n="02"><span class="tag">Requisitos</span><h3>IEEE 830</h3><p>Documenta 16 requisitos funcionales y 8 no funcionales.</p></div>
-    <div class="card reveal d4" data-n="03"><span class="tag">Seguridad</span><h3>ISO/IEC 27001</h3><p>Inicio de sesión, permisos por rol, credenciales protegidas, historial y respaldos.</p></div>
-    <div class="card reveal d5" data-n="04"><span class="tag">Gestión del proyecto</span><h3>ISO/IEC 29110</h3><p>Perfil básico para equipos muy pequeños: roles, cronograma, seguimiento e implementación por etapas.</p></div>
+    <div class="card reveal d3" data-n="02"><span class="tag">Seguridad</span><h3>ISO/IEC 27001</h3><p>Inicio de sesión, permisos por rol, credenciales protegidas, historial y respaldos.</p></div>
+    <div class="card reveal d4" data-n="03"><span class="tag">Gestión del proyecto</span><h3>ISO/IEC 29110</h3><p>Perfil básico para equipos muy pequeños: roles, cronograma, seguimiento e implementación por etapas.</p></div>
+    <div class="card reveal d5" data-n="04"><span class="tag">Requisitos</span><h3>IEEE 830</h3><p>Documenta 16 requisitos funcionales y 8 no funcionales.</p></div>
   </div>
-  <div class="page">14 / 15</div>
-</div></section>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">14 / 19</div>
+</section>
 
-<!-- ===== 11. CONCLUSIÓN ===== -->
-<!-- NOTAS DEL ORADOR 11: (15 s) En conclusión, con roles bien definidos, una arquitectura web y normas de calidad, la papelería JAYA pasa de depender de una libreta a tener información confiable, segura y respaldada. Gracias. -->
+<!-- ===== 15. DIAGRAMA DE GANTT 1/4 ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>11</b>Diagrama de Gantt · 1 de 4</div>
+  <h2 class="reveal d1" style="font-size:52px">Inicio, análisis <em>y diseño</em></h2>
+  <div class="gantt reveal d2"><a href="assets/diagramas/gantt_1.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/gantt_1.png" alt="Diagrama de Gantt, parte 1 de 4"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">15 / 19</div>
+</section>
+
+<!-- ===== 16. DIAGRAMA DE GANTT 2/4 ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>11</b>Diagrama de Gantt · 2 de 4</div>
+  <h2 class="reveal d1" style="font-size:52px">Incrementos <em>1 y 2</em></h2>
+  <div class="gantt reveal d2"><a href="assets/diagramas/gantt_2.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/gantt_2.png" alt="Diagrama de Gantt, parte 2 de 4"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">16 / 19</div>
+</section>
+
+<!-- ===== 17. DIAGRAMA DE GANTT 3/4 ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>11</b>Diagrama de Gantt · 3 de 4</div>
+  <h2 class="reveal d1" style="font-size:52px">Incremento 3: <em>historial y reportes</em></h2>
+  <div class="gantt reveal d2"><a href="assets/diagramas/gantt_3.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/gantt_3.png" alt="Diagrama de Gantt, parte 3 de 4"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">17 / 19</div>
+</section>
+
+<!-- ===== 18. DIAGRAMA DE GANTT 4/4 ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>11</b>Diagrama de Gantt · 4 de 4</div>
+  <h2 class="reveal d1" style="font-size:52px">Pruebas, cierre <em>y entrega</em></h2>
+  <div class="gantt reveal d2"><a href="assets/diagramas/gantt_4.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/gantt_4.png" alt="Diagrama de Gantt, parte 4 de 4"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">18 / 19</div>
+</section>
+
+<!-- ===== 19. CONCLUSIÓN ===== -->
+<!-- NOTAS DEL ORADOR 19: (15 s) En conclusión, con roles bien definidos, una arquitectura web y normas de calidad, la papelería JAYA pasa de depender de una libreta a tener información confiable, segura y respaldada. Gracias. -->
 <section class="slide s-end">
   <div class="big-q">
-    <div class="eyebrow reveal"><b>10</b>Fin</div>
+    <div class="eyebrow reveal"><b>12</b>Conclusión</div>
     <h2 class="reveal d1">De la libreta <em>al sistema</em></h2>
-    <p class="q reveal d2">Gracias.</p>
+    <p class="q reveal d2">Con roles definidos, una arquitectura web y normas de calidad, la papelería JAYA pasa de una libreta a información <em>confiable, segura y respaldada.</em></p>
   </div>
+  <div class="gracias reveal d3" style="left:auto;right:120px">Gracias.</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">19 / 19</div>
 </section>
 
 </main>
@@ -457,7 +593,7 @@ class SlidePresentation{
     });
     addEventListener('wheel',e=>{if(document.body.classList.contains('editing'))return;
       if(Math.abs(e.deltaY)>40){clearTimeout(this.w);this.w=setTimeout(()=>this.show(this.i+(e.deltaY>0?1:-1)),60)}},{passive:true});
-    addEventListener('click',e=>{if(document.body.classList.contains('editing')||e.target.closest('.edit-toggle,.edit-hotzone'))return;
+    addEventListener('click',e=>{if(document.body.classList.contains('editing')||e.target.closest('a,.edit-toggle,.edit-hotzone'))return;
       this.show(this.i+(e.clientX>innerWidth/2?1:-1))});
   }
   touch(){
