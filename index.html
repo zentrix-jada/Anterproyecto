@@ -424,10 +424,45 @@ Esto tiene tres impactos. En lo económico, se reducen las pérdidas por faltant
   <div class="page">08 / 19</div>
 </section>
 
+<!-- ===== 11. CASOS DE USO ===== -->
+<!-- NOTAS DEL ORADOR 11: (40 s) El sistema tiene dos tipos de usuario. El administrador gestiona cuentas y permisos, y tiene acceso a inventario, ventas, entradas, gastos, reportes e historial. El vendedor se concentra en registrar ventas y consultar inventario; cualquier otra función depende de los permisos que le asigne el administrador. En el diagrama de casos de uso se ve esa diferencia. En tecnologías, la interfaz web usa React y CSS, la lógica del servidor Python y los datos se guardan en MySQL. Node.js solo se usa como herramienta para desarrollar en React. -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>07</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Casos <em>de uso</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" alt="Diagrama de casos de uso: administrador y vendedor"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">09 / 19</div>
+</section>
+
+<!-- ===== 12. ENTIDAD RELACIÓN ===== -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>07</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Entidad <em>relación</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/diagrama_e-r.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/diagrama_e-r.png" alt="Diagrama entidad relación de la base de datos"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">10 / 19</div>
+</section>
+
+<!-- ===== 13. DIAGRAMA DE PROCESOS ===== -->
+<!-- NOTAS DEL ORADOR 13: (30 s) Este diagrama muestra el flujo del sistema. El usuario inicia sesión y el sistema valida sus credenciales. Al elegir un módulo, valida sus permisos; si no los tiene, muestra acceso denegado. Si los tiene, realiza la operación; en ventas también se revisan las existencias. La información se guarda en la base de datos con un historial del usuario y la fecha. Al terminar, continúa con otra operación o cierra sesión. -->
+<section class="slide s-fig">
+<div class="pad">
+  <div class="eyebrow reveal"><b>07</b>Diagramas</div>
+  <h2 class="reveal d1" style="font-size:52px">Diagrama de <em>procesos</em></h2>
+  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" alt="Diagrama de procesos del sistema"></a></div>
+</div>
+  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
+  <div class="page">11 / 19</div>
+</section>
+
 <!-- ===== 9. TECNOLOGÍAS ===== -->
 <section class="slide">
 <div class="pad">
-  <div class="eyebrow reveal"><b>07</b>Tecnologías usadas</div>
+  <div class="eyebrow reveal"><b>08</b>Tecnologías usadas</div>
   <h2 class="reveal d1">Con qué <em>se construye</em></h2>
   <div class="logos">
     <div class="card reveal d2"><div class="ico"><img src="assets/tecnologias_usadas/react.png" alt="Logotipo de React"></div><div><h3>React-js <small>Versión 19.3.1</small></h3><p>Permite crear interfaces dinámicas y modulares mediante componentes reutilizables, facilitando el mantenimiento y la escalabilidad del código.</p></div></div>
@@ -437,54 +472,19 @@ Esto tiene tres impactos. En lo económico, se reducen las pérdidas por faltant
   </div>
 </div>
   <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
-  <div class="page">09 / 19</div>
+  <div class="page">12 / 19</div>
 </section>
 
 <!-- ===== 10. HERRAMIENTAS ===== -->
 <section class="slide">
 <div class="pad">
-  <div class="eyebrow reveal"><b>08</b>Herramientas usadas</div>
+  <div class="eyebrow reveal"><b>09</b>Herramientas usadas</div>
   <h2 class="reveal d1">Cómo <em>trabajamos</em></h2>
   <div class="logos tools">
     <div class="card reveal d2"><div class="ico"><img src="assets/herramientas_usadas/github.png" alt="Logotipo de GitHub"></div><div><h3>GitHub</h3><p>Centraliza los repositorios del proyecto en la nube, facilitando la colaboración en equipo, la revisión de código (Pull Requests) y el respaldo continuo.</p></div></div>
     <div class="card reveal d3"><div class="ico"><img src="assets/herramientas_usadas/git.png" alt="Logotipo de Git"></div><div><h3>Git</h3><p>Permite llevar un historial detallado de los cambios en el código fuente, trabajar en ramas paralelas sin conflictos y revertir errores de forma segura.</p></div></div>
     <div class="card reveal d4"><div class="ico"><img src="assets/herramientas_usadas/trello.png" alt="Logotipo de Trello"></div><div><h3>Trello</h3><p>Facilita la organización visual de tareas y el seguimiento del progreso mediante tableros, optimizando la asignación de actividades y entregas.</p></div></div>
   </div>
-</div>
-  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
-  <div class="page">10 / 19</div>
-</section>
-
-<!-- ===== 11. CASOS DE USO ===== -->
-<!-- NOTAS DEL ORADOR 11: (40 s) El sistema tiene dos tipos de usuario. El administrador gestiona cuentas y permisos, y tiene acceso a inventario, ventas, entradas, gastos, reportes e historial. El vendedor se concentra en registrar ventas y consultar inventario; cualquier otra función depende de los permisos que le asigne el administrador. En el diagrama de casos de uso se ve esa diferencia. En tecnologías, la interfaz web usa React y CSS, la lógica del servidor Python y los datos se guardan en MySQL. Node.js solo se usa como herramienta para desarrollar en React. -->
-<section class="slide s-fig">
-<div class="pad">
-  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
-  <h2 class="reveal d1" style="font-size:52px">Casos <em>de uso</em></h2>
-  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Casos%20de%20Uso.png" alt="Diagrama de casos de uso: administrador y vendedor"></a></div>
-</div>
-  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
-  <div class="page">11 / 19</div>
-</section>
-
-<!-- ===== 12. ENTIDAD RELACIÓN ===== -->
-<section class="slide s-fig">
-<div class="pad">
-  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
-  <h2 class="reveal d1" style="font-size:52px">Entidad <em>relación</em></h2>
-  <div class="shot figure reveal d2"><a href="assets/diagramas/diagrama_e-r.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/diagrama_e-r.png" alt="Diagrama entidad relación de la base de datos"></a></div>
-</div>
-  <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
-  <div class="page">12 / 19</div>
-</section>
-
-<!-- ===== 13. DIAGRAMA DE PROCESOS ===== -->
-<!-- NOTAS DEL ORADOR 13: (30 s) Este diagrama muestra el flujo del sistema. El usuario inicia sesión y el sistema valida sus credenciales. Al elegir un módulo, valida sus permisos; si no los tiene, muestra acceso denegado. Si los tiene, realiza la operación; en ventas también se revisan las existencias. La información se guarda en la base de datos con un historial del usuario y la fecha. Al terminar, continúa con otra operación o cierra sesión. -->
-<section class="slide s-fig">
-<div class="pad">
-  <div class="eyebrow reveal"><b>09</b>Diagramas</div>
-  <h2 class="reveal d1" style="font-size:52px">Diagrama de <em>procesos</em></h2>
-  <div class="shot figure reveal d2"><a href="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" target="_blank" title="Abrir imagen completa"><img src="assets/diagramas/Diagrama%20de%20Procesos%20v2.png" alt="Diagrama de procesos del sistema"></a></div>
 </div>
   <div class="logo-mini"><img src="assets/logo-jaya.png" alt="Papelería JAYA"></div>
   <div class="page">13 / 19</div>
